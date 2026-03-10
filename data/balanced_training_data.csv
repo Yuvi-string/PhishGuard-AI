@@ -1,0 +1,11 @@
+url_length,has_ip_address,has_at_symbol,double_slash_after_scheme,has_dash,subdomain_level,path_length,query_length,fragment_length,num_dots,num_digits,num_special_chars,suspicious_tld,label,source,subject_length,body_length,combined_length,suspicious_subject_count,suspicious_body_count,caps_ratio,exclamation_count,question_count,link_count,email_mention_count
+39.0,0.0,0.0,1.0,1.0,0.0,7.0,0.0,0.0,1.0,0.0,4.0,1.0,1,openphish,,,,,,,,,,
+,,,,,,,,,,,,,0,enron,23.0,74.0,98.0,0.0,0.0,0.0963855421686747,0.0,0.0,0.0,0.0
+55.0,0.0,0.0,1.0,1.0,0.0,5.0,0.0,0.0,1.0,0.0,6.0,0.0,1,openphish,,,,,,,,,,
+,,,,,,,,,,,,,0,enron,23.0,93.0,117.0,0.0,0.0,0.0594059405940594,0.0,0.0,0.0,0.0
+40.0,0.0,0.0,1.0,1.0,0.0,6.0,0.0,0.0,1.0,0.0,4.0,1.0,1,openphish,,,,,,,,,,
+,,,,,,,,,,,,,0,enron,22.0,78.0,101.0,0.0,1.0,0.11904761904761904,0.0,0.0,0.0,0.0
+42.0,0.0,0.0,1.0,1.0,0.0,7.0,0.0,0.0,1.0,0.0,4.0,1.0,1,openphish,,,,,,,,,,
+,,,,,,,,,,,,,0,enron,24.0,96.0,121.0,0.0,0.0,0.07692307692307693,0.0,0.0,0.0,0.0
+,,,,,,,,,,,,,0,enron,27.0,97.0,125.0,0.0,0.0,0.046296296296296294,0.0,0.0,0.0,0.0
+45.0,0.0,0.0,1.0,1.0,0.0,6.0,0.0,0.0,1.0,0.0,5.0,1.0,1,openphish,,,,,,,,,,

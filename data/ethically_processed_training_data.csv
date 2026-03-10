@@ -1,0 +1,11 @@
+label,source,url_length,has_ip_address,has_at_symbol,double_slash_after_scheme,has_dash,subdomain_level,path_length,query_length,subject_length,body_length,suspicious_subject_count,suspicious_body_count
+1,openphish,39.0,0.0,0.0,1.0,1.0,0.0,7.0,0.0,,,,
+0,enron,,0.0,,,,,,,23.0,74.0,0.0,0.0
+1,openphish,55.0,,0.0,1.0,1.0,0.0,5.0,0.0,,,,
+0,enron,,0.0,,,,,,,23.0,93.0,0.0,0.0
+1,openphish,40.0,0.0,0.0,1.0,1.0,0.0,6.0,0.0,,,,
+0,enron,,0.0,,,,,,,22.0,78.0,0.0,1.0
+1,openphish,42.0,,0.0,1.0,1.0,0.0,7.0,0.0,,,,
+0,enron,,,,,,,,,24.0,96.0,0.0,0.0
+0,enron,,,,,,,,,27.0,97.0,0.0,0.0
+1,openphish,45.0,,0.0,1.0,1.0,0.0,6.0,0.0,,,,

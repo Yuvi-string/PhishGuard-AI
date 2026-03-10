@@ -1,0 +1,353 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Smooth scroll for hash-link navigation */
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px;
+}
+
+/* Custom Premium Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #09090b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #27272a;
+  border-radius: 10px;
+  border: 2px solid #09090b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3f3f46;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+::selection {
+  background: rgba(59, 130, 246, 0.3);
+  color: #fff;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #3f3f46;
+  border-radius: 4px;
+  border: none;
+}
+
+
+/* Custom Color Theme Variables */
+:root {
+  --crisp-white: #FFFFFF;
+  --off-white: #F1FAEE;
+  --light-gray: #D3D3D3;
+  --dark-gray: #6B7280;
+  --text-dark: #1F2937;
+  --accent-blue: #3B82F6;
+  --accent-green: #10B981;
+  --accent-red: #EF4444;
+  --accent-purple: #8B5CF6;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-slate-100 font-sans antialiased;
+  }
+
+  /* Typography improvements for readability */
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-slate-100;
+  }
+
+  p {
+    @apply text-slate-400;
+  }
+
+  a {
+    @apply text-blue-400 hover:text-blue-300;
+  }
+}
+
+/* Custom Component Styles */
+@layer components {
+  .card {
+    @apply bg-zinc-900 border border-zinc-800 rounded-xl shadow-sm hover:shadow-md transition-shadow;
+  }
+
+  .btn-primary {
+    @apply bg-blue-600 hover:bg-blue-500 text-white font-medium rounded-lg px-4 py-2 transition-colors;
+  }
+
+  .btn-secondary {
+    @apply bg-zinc-900 border border-zinc-700 text-slate-200 hover:bg-zinc-800 font-medium rounded-lg px-4 py-2 transition-colors;
+  }
+
+  .input-field {
+    @apply bg-zinc-900 border border-zinc-700 rounded-lg px-4 py-2 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent;
+  }
+
+  .navbar {
+    @apply bg-zinc-950/90 backdrop-blur-md border-b border-zinc-800;
+  }
+
+  .sidebar {
+    @apply bg-zinc-950 border-r border-zinc-800;
+  }
+
+  .dashboard-grid {
+    @apply bg-zinc-900 rounded-xl border border-zinc-800 p-6;
+  }
+
+  .stat-card {
+    @apply bg-zinc-900 rounded-xl border border-zinc-800 p-6 shadow-sm hover:shadow-md transition-all;
+  }
+
+  .threat-high {
+    @apply bg-red-900/20 border border-red-900/50 text-red-400;
+  }
+
+  .threat-medium {
+    @apply bg-orange-900/20 border border-orange-900/50 text-orange-400;
+  }
+
+  .threat-low {
+    @apply bg-green-900/20 border border-green-900/50 text-green-400;
+  }
+}
+
+@keyframes blob {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+
+  33% {
+    transform: translate(40px, -60px) scale(1.1);
+  }
+
+  66% {
+    transform: translate(-30px, 50px) scale(0.9);
+  }
+
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-blob {
+  animation: blob 10s infinite;
+}
+
+.animate-blob-delay {
+  animation: blob 14s infinite;
+}
+
+@keyframes gradientMove {
+  0% {
+    transform: translate(0px, 0px) scale(1);
+  }
+
+  50% {
+    transform: translate(-40px, 40px) scale(1.05);
+  }
+
+  100% {
+    transform: translate(0px, 0px) scale(1);
+  }
+}
+
+.animate-gradientMove {
+  animation: gradientMove 8s ease-in-out infinite;
+}
+
+@media print {
+
+  /* Hide non-content elements */
+  nav,
+  footer,
+  .sidebar,
+  button,
+  input,
+  .no-print {
+    display: none !important;
+  }
+
+  /* Reset background and text colors for print */
+  body {
+    background: white !important;
+    color: black !important;
+  }
+
+  /* Ensure content takes full width */
+  .min-h-screen {
+    min-height: auto !important;
+    padding-top: 0 !important;
+  }
+
+  /* Adjust container width */
+  .max-w-7xl,
+  .max-w-5xl {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* Remove dark mode styles often used in cards */
+  .bg-zinc-950,
+  .bg-zinc-900,
+  .bg-zinc-800 {
+    background: white !important;
+    border: 1px solid #ddd !important;
+    box-shadow: none !important;
+  }
+
+  /* Typography adjustments */
+  h1,
+  h2,
+  h3,
+  p,
+  span,
+  div {
+    color: black !important;
+    -webkit-text-fill-color: black !important;
+  }
+
+  /* Ensure tables print well */
+  table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+  }
+
+  th,
+  td {
+    border: 1px solid #ddd !important;
+    padding: 8px !important;
+  }
+}
+
+/* ==========================================================
+   🧠 DYNAMIC TAILWIND LIGHT/DARK OVERRIDES
+   Maps existing hardcoded zinc/dark utility classes directly 
+   into bright light mode configurations securely without 
+   risking structural changes in JSX files or dirty CSS filters.
+   ========================================================== */
+
+/* ── LIGHT MODE DEFAULTS (When .dark is not present) ── */
+html:not(.dark) {
+  --tw-bg-opacity: 1;
+  background-color: #f8fafc;
+  color: #0f172a;
+}
+
+html:not(.dark) .bg-zinc-950 {
+  background-color: #f8fafc !important;
+}
+
+html:not(.dark) .bg-zinc-900 {
+  background-color: #ffffff !important;
+}
+
+html:not(.dark) .bg-zinc-800 {
+  background-color: #f1f5f9 !important;
+}
+
+html:not(.dark) .border-zinc-800 {
+  border-color: #e2e8f0 !important;
+}
+
+html:not(.dark) .border-zinc-700 {
+  border-color: #cbd5e1 !important;
+}
+
+html:not(.dark) .text-zinc-500 {
+  color: #64748b !important;
+}
+
+html:not(.dark) .text-zinc-400 {
+  color: #94a3b8 !important;
+}
+
+html:not(.dark) .text-zinc-600 {
+  color: #475569 !important;
+}
+
+/* Safely map .text-white to dark text ONLY inside standard block elements, 
+   ignoring buttons & gradient features where text-white is strictly necessary */
+html:not(.dark) h1.text-white,
+html:not(.dark) h2.text-white,
+html:not(.dark) h3.text-white,
+html:not(.dark) p.text-white,
+html:not(.dark) span.text-white:not(:is(button *)):not(:is(.bg-blue-600 *)):not(:is(.bg-emerald-500 *)):not(:is([class*="from-"] *)),
+html:not(.dark) div.text-white {
+  color: #0f172a !important;
+}
+
+/* Specific transparency overrides */
+html:not(.dark) .bg-zinc-950\/90 {
+  background-color: rgba(248, 250, 252, 0.9) !important;
+}
+
+html:not(.dark) .bg-zinc-950\/60 {
+  background-color: rgba(248, 250, 252, 0.6) !important;
+}
+
+html:not(.dark) .bg-zinc-900\/50 {
+  background-color: rgba(255, 255, 255, 0.5) !important;
+}
+
+html:not(.dark) .bg-zinc-900\/40 {
+  background-color: rgba(255, 255, 255, 0.4) !important;
+}
+
+html:not(.dark) .bg-zinc-900\/60 {
+  background-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+html:not(.dark) .border-zinc-800\/80 {
+  border-color: rgba(226, 232, 240, 0.8) !important;
+}
+
+html:not(.dark) .border-zinc-800\/60 {
+  border-color: rgba(226, 232, 240, 0.6) !important;
+}
+
+html:not(.dark) .border-transparent {
+  border-color: transparent !important;
+}
+
+/* Handle shadows */
+html:not(.dark) .shadow-xl {
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.05), 0 4px 6px -4px rgba(0, 0, 0, 0.05) !important;
+}
+
+html:not(.dark) .shadow-2xl {
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.1) !important;
+}
+
+html {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}

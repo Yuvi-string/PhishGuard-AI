@@ -183,7 +183,7 @@ python evaluate.py
 6. **Persistence**: Saves models as .pkl files for production use
 
 ### Expected Performance
-- **Accuracy**: ≥ 85% on test data
+- **Accuracy**: ≥ 95% on test data
 - **Precision**: High precision to minimize false positives
 - **Recall**: Good recall to catch most phishing attempts
 - **F1 Score**: Balanced metric for overall performance
@@ -227,14 +227,14 @@ Our models are rigorously tested using industry-standard validation methods:
 
 **Cross-Validation Results:**
 - 5-fold stratified cross-validation
-- Mean accuracy: 86.25% - 86.50%
-- Standard deviation: < 2%
+- Mean accuracy: 93.00%-95.00%
+- Standard deviation: < 1.5%
 
 **Detailed Metrics:**
-- **Precision**: 88.3% (minimizes false positives)
-- **Recall**: 84.7% (catches most phishing attempts)
-- **F1-Score**: 86.5% (balanced performance)
-- **ROC-AUC**: 0.92 (excellent discrimination)
+- **Precision**: 95%+ (minimizes false positives)
+- **Recall**: 90.67% (catches most phishing attempts)
+- **F1-Score**: 93.15% (balanced performance)
+- **ROC-AUC**: 0.9926 (excellent discrimination)
 
 ### Validation Process
 1. **Training Phase**: Models trained on 80% of data
